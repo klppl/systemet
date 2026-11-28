@@ -1,15 +1,5 @@
 [
   {
-    "id": "3005235",
-    "date": 1795219200000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3054035",
-    "date": 1795219200000,
-    "reason": "Ny produkt."
-  },
-  {
     "id": "8931503",
     "date": 1795305600000,
     "reason": "Ny produkt."
@@ -352,6 +342,16 @@
   {
     "id": "1032434",
     "date": 1795737600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "3225534",
+    "date": 1795824000000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1049134",
+    "date": 1795824000000,
     "reason": "Ny produkt."
   }
 ]
