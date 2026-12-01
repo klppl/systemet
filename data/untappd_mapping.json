@@ -22425,5 +22425,59 @@
     "rating_count": 272658,
     "beer_slug": "brouwerij-verhaeghe-duchesse-de-bourgogne",
     "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3954_c81f1_sm.jpeg"
+  },
+  "8834303": {
+    "bid": 6141118,
+    "beer_name": "Barrel Pie",
+    "brewery_name": "The Bruery",
+    "rating_score": 4.12,
+    "rating_count": 313,
+    "beer_slug": "the-bruery-barrel-pie",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6141118_2ac12_sm.jpeg"
+  },
+  "8834503": {
+    "bid": 6323379,
+    "beer_name": "Morning In Saigon",
+    "brewery_name": "The Bruery",
+    "rating_score": 4.06,
+    "rating_count": 403,
+    "beer_slug": "the-bruery-morning-in-saigon",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6323379_a79f5_sm.jpeg"
+  },
+  "8891234": {
+    "bid": 7659300,
+    "beer_name": "Pastry Factory: Chocolate Chip Cookie Dough",
+    "brewery_name": "Moersleutel Craft Brewery",
+    "rating_score": 4.01,
+    "rating_count": 221,
+    "beer_slug": "moersleutel-craft-brewery-pastry-factory-chocolate-chip-cookie-dough",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7659300_2e889_sm.jpeg"
+  },
+  "8807134": {
+    "bid": 6912144,
+    "beer_name": "Pastry Factory: Jaggery Carrot Cake",
+    "brewery_name": "Moersleutel Craft Brewery",
+    "rating_score": 3.9,
+    "rating_count": 86,
+    "beer_slug": "moersleutel-craft-brewery-pastry-factory-jaggery-carrot-cake",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6912144_9e27a_sm.jpeg"
+  },
+  "8871434": {
+    "bid": 7659291,
+    "beer_name": "Pastry Factory: Pecan & Pear Pie",
+    "brewery_name": "Moersleutel Craft Brewery",
+    "rating_score": 3.98,
+    "rating_count": 174,
+    "beer_slug": "moersleutel-craft-brewery-pastry-factory-pecan-and-pear-pie",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7659291_b671c_sm.jpeg"
+  },
+  "8891602": {
+    "bid": 332969,
+    "beer_name": "Trooper",
+    "brewery_name": "Robinsons Brewery",
+    "rating_score": 3.37,
+    "rating_count": 158310,
+    "beer_slug": "robinsons-brewery-trooper",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-332969_b4001_sm.jpeg"
   }
 }
