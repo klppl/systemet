@@ -22479,5 +22479,32 @@
     "rating_count": 158310,
     "beer_slug": "robinsons-brewery-trooper",
     "beer_label": "https://assets.untappd.com/site/beer_logos/beer-332969_b4001_sm.jpeg"
+  },
+  "8802203": {
+    "bid": 4159870,
+    "beer_name": "Bakery: Sticky Bun",
+    "brewery_name": "The Bruery",
+    "rating_score": 4.12,
+    "rating_count": 7746,
+    "beer_slug": "the-bruery-bakery-sticky-bun",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4159870_d13b0_sm.jpeg"
+  },
+  "8861503": {
+    "bid": 6448450,
+    "beer_name": "Bakery: Gingerbread Cookie",
+    "brewery_name": "The Bruery",
+    "rating_score": 4.06,
+    "rating_count": 213,
+    "beer_slug": "the-bruery-bakery-gingerbread-cookie",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6448450_7a68b_sm.jpeg"
+  },
+  "8809103": {
+    "bid": 6323382,
+    "beer_name": "Bakery: Rocky Road Brownie",
+    "brewery_name": "The Bruery",
+    "rating_score": 3.92,
+    "rating_count": 523,
+    "beer_slug": "the-bruery-bakery-rocky-road-brownie",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6323382_765a7_sm.jpeg"
   }
 }
