@@ -1,90 +1,5 @@
 [
   {
-    "id": "3271835",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3786835",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3581835",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1036703",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1001101",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1035903",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1059502",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1050603",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1352234",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1053034",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1047534",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1044834",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1081634",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1349434",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1348335",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1348134",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1032434",
-    "date": 1795737600000,
-    "reason": "Ny produkt."
-  },
-  {
     "id": "3225534",
     "date": 1795824000000,
     "reason": "Ny produkt."
@@ -1858,5 +1773,40 @@
     "id": "3185235",
     "date": 1796256000000,
     "reason": "Priset ändrades från 34.1 till 33.9 kr."
+  },
+  {
+    "id": "3023903",
+    "date": 1796342400000,
+    "reason": "Priset ändrades från 35.6 till 36.0 kr."
+  },
+  {
+    "id": "3316903",
+    "date": 1796342400000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "3867503",
+    "date": 1796342400000,
+    "reason": "Priset ändrades från 50.1 till 49.9 kr."
+  },
+  {
+    "id": "3866603",
+    "date": 1796342400000,
+    "reason": "Priset ändrades från 28.0 till 27.9 kr."
+  },
+  {
+    "id": "3857102",
+    "date": 1796342400000,
+    "reason": "Priset ändrades från 34.8 till 35.0 kr."
+  },
+  {
+    "id": "3246835",
+    "date": 1796342400000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "3372835",
+    "date": 1796342400000,
+    "reason": "Priset ändrades från 27.1 till 26.9 kr."
   }
 ]
