@@ -22686,5 +22686,14 @@
     "rating_count": 257,
     "beer_slug": "the-bruery-shoot-out-the-sun",
     "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5935789_b0915_sm.jpeg"
+  },
+  "8878503": {
+    "bid": 6421863,
+    "beer_name": "The Gift",
+    "brewery_name": "The Bruery",
+    "rating_score": 4.14,
+    "rating_count": 280,
+    "beer_slug": "the-bruery-the-gift",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6421863_49f27_sm.jpeg"
   }
 }
