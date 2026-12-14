@@ -22695,5 +22695,69 @@
     "rating_count": 280,
     "beer_slug": "the-bruery-the-gift",
     "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6421863_49f27_sm.jpeg"
+  },
+  "8833834": {
+    "bid": 6131802,
+    "beer_name": "Petaluma",
+    "brewery_name": "Superflux Beer Company",
+    "rating_score": 4.03,
+    "rating_count": 432,
+    "beer_slug": "superflux-beer-company-petaluma",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6131802_9b45a_sm.jpeg"
+  },
+  "8835434": {
+    "bid": 1863329,
+    "beer_name": "Happyness",
+    "brewery_name": "Superflux Beer Company",
+    "rating_score": 3.96,
+    "rating_count": 9059,
+    "beer_slug": "superflux-beer-company-happyness",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-1863329_7596d_sm.jpeg"
+  },
+  "8881334": null,
+  "8804434": {
+    "bid": 7647634,
+    "beer_name": "High Tatras",
+    "brewery_name": "Verdant Brewing Co",
+    "rating_score": 3.99,
+    "rating_count": 670,
+    "beer_slug": "verdant-brewing-co-high-tatras",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7647634_53bc8_sm.jpeg"
+  },
+  "8826834": {
+    "bid": 2430837,
+    "beer_name": "Don’t Fear the Ferryman",
+    "brewery_name": "Verdant Brewing Co",
+    "rating_score": 4.08,
+    "rating_count": 4448,
+    "beer_slug": "verdant-brewing-co-don-t-fear-the-ferryman",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-2430837_e8b9e_sm.jpeg"
+  },
+  "8894934": {
+    "bid": 7616723,
+    "beer_name": "The Universe Loves You",
+    "brewery_name": "Verdant Brewing Co",
+    "rating_score": 4,
+    "rating_count": 994,
+    "beer_slug": "verdant-brewing-co-the-universe-loves-you",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7616723_9c77f_sm.jpeg"
+  },
+  "8826934": {
+    "bid": 7647700,
+    "beer_name": "Only Entropy Comes Easy",
+    "brewery_name": "Verdant Brewing Co",
+    "rating_score": 3.92,
+    "rating_count": 313,
+    "beer_slug": "verdant-brewing-co-only-entropy-comes-easy",
+    "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-211325_2ba94.jpeg"
+  },
+  "8892202": {
+    "bid": 6620663,
+    "beer_name": "Amburana Gem",
+    "brewery_name": "The Bruery",
+    "rating_score": 4.14,
+    "rating_count": 343,
+    "beer_slug": "the-bruery-amburana-gem",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6620663_2b459_sm.jpeg"
   }
 }
