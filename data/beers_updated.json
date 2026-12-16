@@ -1,25 +1,5 @@
 [
   {
-    "id": "3261403",
-    "date": 1796774400000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3180335",
-    "date": 1796774400000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3269735",
-    "date": 1796774400000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3032735",
-    "date": 1796774400000,
-    "reason": "Ny produkt."
-  },
-  {
     "id": "8878503",
     "date": 1796860800000,
     "reason": "Ny produkt."
@@ -202,6 +182,11 @@
   {
     "id": "3255735",
     "date": 1797292800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "3859635",
+    "date": 1797379200000,
     "reason": "Ny produkt."
   }
 ]
