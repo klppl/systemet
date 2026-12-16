@@ -22759,5 +22759,77 @@
     "rating_count": 343,
     "beer_slug": "the-bruery-amburana-gem",
     "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6620663_2b459_sm.jpeg"
+  },
+  "8886903": {
+    "bid": 7636041,
+    "beer_name": "KURAIA",
+    "brewery_name": "Laugar Brewery",
+    "rating_score": 4.11,
+    "rating_count": 157,
+    "beer_slug": "laugar-brewery-kuraia",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7636041_ddffc_sm.jpeg"
+  },
+  "8876903": {
+    "bid": 1408896,
+    "beer_name": "BRASKADI",
+    "brewery_name": "Laugar Brewery",
+    "rating_score": 4.01,
+    "rating_count": 5101,
+    "beer_slug": "laugar-brewery-braskadi",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-1408896_25c2d_sm.jpeg"
+  },
+  "8897834": {
+    "bid": 2117285,
+    "beer_name": "Easy Tiger",
+    "brewery_name": "Superflux Beer Company",
+    "rating_score": 3.9,
+    "rating_count": 4513,
+    "beer_slug": "superflux-beer-company-easy-tiger",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-2117285_11bc3_sm.jpeg"
+  },
+  "8827034": {
+    "bid": 7661687,
+    "beer_name": "Experimental DIPA #3",
+    "brewery_name": "Superflux Beer Company",
+    "rating_score": 4.18,
+    "rating_count": 98,
+    "beer_slug": "superflux-beer-company-experimental-dipa-3",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7661687_8b483_sm.jpeg"
+  },
+  "8827234": {
+    "bid": 239396,
+    "beer_name": "Bear State",
+    "brewery_name": "Thornbridge Brewery",
+    "rating_score": 3.75,
+    "rating_count": 8761,
+    "beer_slug": "thornbridge-brewery-bear-state",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-239396_294ab_sm.jpeg"
+  },
+  "8801934": {
+    "bid": 2779769,
+    "beer_name": "Salted Caramel Lucaria",
+    "brewery_name": "Thornbridge Brewery",
+    "rating_score": 3.7,
+    "rating_count": 10534,
+    "beer_slug": "thornbridge-brewery-salted-caramel-lucaria",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-2779769_0f17d_sm.jpeg"
+  },
+  "8814401": {
+    "bid": 7697902,
+    "beer_name": "Heights - 3 Year Reserve (2026)",
+    "brewery_name": "Wax Wings Brewing Company",
+    "rating_score": 4.47,
+    "rating_count": 28,
+    "beer_slug": "wax-wings-brewing-company-heights-3-year-reserve-2026",
+    "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-383060_338c7.jpeg"
+  },
+  "8803103": {
+    "bid": 4212826,
+    "beer_name": "Bracia",
+    "brewery_name": "Thornbridge Brewery",
+    "rating_score": 3.87,
+    "rating_count": 1958,
+    "beer_slug": "thornbridge-brewery-bracia",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4212826_e432f_sm.jpeg"
   }
 }
