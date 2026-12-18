@@ -22831,5 +22831,69 @@
     "rating_count": 1958,
     "beer_slug": "thornbridge-brewery-bracia",
     "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4212826_e432f_sm.jpeg"
+  },
+  "3650935": null,
+  "3344135": {
+    "bid": 6082376,
+    "beer_name": "Högdalen Inte Hazy IPA",
+    "brewery_name": "Gröna Linjen Bryggeri",
+    "rating_score": 3.39,
+    "rating_count": 1015,
+    "beer_slug": "grona-linjen-bryggeri-hogdalen-inte-hazy-ipa",
+    "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-290778_32dab.jpeg"
+  },
+  "3407735": {
+    "bid": 1919860,
+    "beer_name": "Gullmars IPA",
+    "brewery_name": "Gröna Linjen Bryggeri",
+    "rating_score": 3.46,
+    "rating_count": 3736,
+    "beer_slug": "grona-linjen-bryggeri-gullmars-ipa",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-1919860_75a10_sm.jpeg"
+  },
+  "3225834": {
+    "bid": 5574364,
+    "beer_name": "Bira Bira Bira",
+    "brewery_name": "Gröna Linjen Bryggeri",
+    "rating_score": 3.09,
+    "rating_count": 1851,
+    "beer_slug": "grona-linjen-bryggeri-bira-bira-bira",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5574364_ef24f_sm.jpeg"
+  },
+  "3864735": {
+    "bid": 46095,
+    "beer_name": "Dubbel IPA",
+    "brewery_name": "Eskilstuna Ölkultur",
+    "rating_score": 3.58,
+    "rating_count": 5474,
+    "beer_slug": "eskilstuna-olkultur-dubbel-ipa",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-46095_64495_sm.jpeg"
+  },
+  "3315335": {
+    "bid": 2720691,
+    "beer_name": "Original IPA",
+    "brewery_name": "Eskilstuna Ölkultur",
+    "rating_score": 3.34,
+    "rating_count": 3052,
+    "beer_slug": "eskilstuna-olkultur-original-ipa",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-2720691_89fd1_sm.jpeg"
+  },
+  "3704435": {
+    "bid": 2145021,
+    "beer_name": "Eskilstuna Red IPA",
+    "brewery_name": "Eskilstuna Ölkultur",
+    "rating_score": 3.29,
+    "rating_count": 3481,
+    "beer_slug": "eskilstuna-olkultur-eskilstuna-red-ipa",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-2145021_23b01_sm.jpeg"
+  },
+  "3357935": {
+    "bid": 3071929,
+    "beer_name": "Utvandraren India Pale Ale",
+    "brewery_name": "Kvarnagårdens Bryggeri",
+    "rating_score": 3.46,
+    "rating_count": 2893,
+    "beer_slug": "kvarnagardens-bryggeri-utvandraren-india-pale-ale",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3071929_69c79_sm.jpeg"
   }
 }

@@ -1,15 +1,5 @@
 [
   {
-    "id": "3225834",
-    "date": 1796947200000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3407735",
-    "date": 1796947200000,
-    "reason": "Ny produkt."
-  },
-  {
     "id": "8892202",
     "date": 1797120000000,
     "reason": "Ny produkt."
@@ -132,6 +122,41 @@
   {
     "id": "3091435",
     "date": 1797465600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1309812",
+    "date": 1797552000000,
+    "reason": "Priset ändrades från 31.9 till 30.2 kr."
+  },
+  {
+    "id": "3379635",
+    "date": 1797552000000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "3344035",
+    "date": 1797552000000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "3448434",
+    "date": 1797552000000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "100535",
+    "date": 1797552000000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "3235535",
+    "date": 1797552000000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "8439215",
+    "date": 1797552000000,
     "reason": "Ny produkt."
   }
 ]
