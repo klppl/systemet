@@ -22895,5 +22895,34 @@
     "rating_count": 2893,
     "beer_slug": "kvarnagardens-bryggeri-utvandraren-india-pale-ale",
     "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3071929_69c79_sm.jpeg"
+  },
+  "8850734": {
+    "bid": 3297183,
+    "beer_name": "Dancing With Demons",
+    "brewery_name": "Wax Wings Brewing Company",
+    "rating_score": 4.22,
+    "rating_count": 203,
+    "beer_slug": "wax-wings-brewing-company-dancing-with-demons",
+    "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-383060_338c7.jpeg"
+  },
+  "8827134": {
+    "bid": 5197825,
+    "beer_name": "Mishe-Mokwa",
+    "brewery_name": "Wax Wings Brewing Company",
+    "rating_score": 3.92,
+    "rating_count": 484,
+    "beer_slug": "wax-wings-brewing-company-mishe-mokwa",
+    "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-383060_338c7.jpeg"
+  },
+  "8889434": null,
+  "8842334": null,
+  "8859134": {
+    "bid": 7609291,
+    "beer_name": "Fruits With Benefits",
+    "brewery_name": "FUERST WIACEK Berlin",
+    "rating_score": 3.98,
+    "rating_count": 197,
+    "beer_slug": "fuerst-wiacek-berlin-fruits-with-benefits",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7609291_17e16_sm.jpeg"
   }
 }
