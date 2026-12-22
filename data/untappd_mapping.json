@@ -22924,5 +22924,50 @@
     "rating_count": 197,
     "beer_slug": "fuerst-wiacek-berlin-fruits-with-benefits",
     "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7609291_17e16_sm.jpeg"
+  },
+  "8802934": {
+    "bid": 4196512,
+    "beer_name": "The Creamery - Strawberry Cheesecake",
+    "brewery_name": "Superflux Beer Company",
+    "rating_score": 3.92,
+    "rating_count": 747,
+    "beer_slug": "superflux-beer-company-the-creamery-strawberry-cheesecake",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4196512_23f0a_sm.jpeg"
+  },
+  "8861334": {
+    "bid": 7684549,
+    "beer_name": "Sticky Licky",
+    "brewery_name": "Salama Brewing Company",
+    "rating_score": 3.75,
+    "rating_count": 197,
+    "beer_slug": "salama-brewing-company-sticky-licky",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7684549_0e825_sm.jpeg"
+  },
+  "8860634": {
+    "bid": 4182793,
+    "beer_name": "BBA Zebreo",
+    "brewery_name": "Salama Brewing Company",
+    "rating_score": 3.93,
+    "rating_count": 346,
+    "beer_slug": "salama-brewing-company-bba-zebreo",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4182793_9fac8_sm.jpeg"
+  },
+  "8860734": {
+    "bid": 7709269,
+    "beer_name": "Vanilla of Us",
+    "brewery_name": "Salama Brewing Company",
+    "rating_score": 3.77,
+    "rating_count": 30,
+    "beer_slug": "salama-brewing-company-vanilla-of-us",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7709269_72116_sm.jpeg"
+  },
+  "8860934": {
+    "bid": 3299541,
+    "beer_name": "Liquid Rorschach",
+    "brewery_name": "Salama Brewing Company",
+    "rating_score": 3.96,
+    "rating_count": 1170,
+    "beer_slug": "salama-brewing-company-liquid-rorschach",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3299541_52621_sm.jpeg"
   }
 }
