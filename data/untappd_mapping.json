@@ -22969,5 +22969,32 @@
     "rating_count": 1170,
     "beer_slug": "salama-brewing-company-liquid-rorschach",
     "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3299541_52621_sm.jpeg"
+  },
+  "8897301": {
+    "bid": 5784174,
+    "beer_name": "Fluweel (2023 - Bottle)",
+    "brewery_name": "Boerenerf",
+    "rating_score": 4.13,
+    "rating_count": 1266,
+    "beer_slug": "boerenerf-fluweel-2023-bottle",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5784174_f5279_sm.jpeg"
+  },
+  "8845303": {
+    "bid": 7694273,
+    "beer_name": "SABBRA KADABRA",
+    "brewery_name": "Laugar Brewery",
+    "rating_score": 4.1,
+    "rating_count": 160,
+    "beer_slug": "laugar-brewery-sabbra-kadabra",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7694273_4b2f5_sm.jpeg"
+  },
+  "8847203": {
+    "bid": 7694277,
+    "beer_name": "RECKLESS RIOT",
+    "brewery_name": "Laugar Brewery",
+    "rating_score": 4.04,
+    "rating_count": 95,
+    "beer_slug": "laugar-brewery-reckless-riot",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7694277_42fe0_sm.jpeg"
   }
 }
