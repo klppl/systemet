@@ -1,40 +1,5 @@
 [
   {
-    "id": "1309812",
-    "date": 1797552000000,
-    "reason": "Priset ändrades från 31.9 till 30.2 kr."
-  },
-  {
-    "id": "3379635",
-    "date": 1797552000000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3344035",
-    "date": 1797552000000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3448434",
-    "date": 1797552000000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "100535",
-    "date": 1797552000000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3235535",
-    "date": 1797552000000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "8439215",
-    "date": 1797552000000,
-    "reason": "Ny produkt."
-  },
-  {
     "id": "3341215",
     "date": 1797638400000,
     "reason": "Ny produkt."
@@ -1012,6 +977,81 @@
   {
     "id": "8924603",
     "date": 1798070400000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "3772635",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "8227835",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "8966535",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1322212",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1121412",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1347203",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1032732",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1343134",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1002134",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1001634",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1055234",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1095734",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1052634",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1032434",
+    "date": 1798156800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "9319234",
+    "date": 1798156800000,
     "reason": "Ny produkt."
   }
 ]

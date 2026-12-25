@@ -22996,5 +22996,32 @@
     "rating_count": 95,
     "beer_slug": "laugar-brewery-reckless-riot",
     "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7694277_42fe0_sm.jpeg"
+  },
+  "8966535": {
+    "bid": 9657,
+    "beer_name": "Big Wave",
+    "brewery_name": "Kona Brewing Hawaii",
+    "rating_score": 3.52,
+    "rating_count": 534011,
+    "beer_slug": "kona-brewing-hawaii-big-wave",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-9657_f1704_sm.jpeg"
+  },
+  "8227835": {
+    "bid": 3395995,
+    "beer_name": "Dessert In A Can - Neapolitan Ice Cream",
+    "brewery_name": "Amundsen Brewery",
+    "rating_score": 3.93,
+    "rating_count": 20656,
+    "beer_slug": "amundsen-brewery-dessert-in-a-can-neapolitan-ice-cream",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3395995_a408e_sm.jpeg"
+  },
+  "3772635": {
+    "bid": 5424639,
+    "beer_name": "Bärfis (4.0%)",
+    "brewery_name": "Kvarnagårdens Bryggeri",
+    "rating_score": 3.15,
+    "rating_count": 6961,
+    "beer_slug": "kvarnagardens-bryggeri-barfis-4-0",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5424639_54ef8_sm.jpeg"
   }
 }
