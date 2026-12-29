@@ -23473,5 +23473,14 @@
   },
   "3253135": null,
   "3006035": null,
-  "3074935": null
+  "3074935": null,
+  "8872334": {
+    "bid": 4476235,
+    "beer_name": "Stone To the Bone",
+    "brewery_name": "Great Notion Brewing",
+    "rating_score": 4.1,
+    "rating_count": 2093,
+    "beer_slug": "great-notion-brewing-stone-to-the-bone",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4476235_f8f98_sm.jpeg"
+  }
 }
