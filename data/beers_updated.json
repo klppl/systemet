@@ -1,40 +1,5 @@
 [
   {
-    "id": "3060615",
-    "date": 1798070400000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3234735",
-    "date": 1798070400000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3198634",
-    "date": 1798070400000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3555134",
-    "date": 1798070400000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3056335",
-    "date": 1798070400000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "3087815",
-    "date": 1798070400000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "8924603",
-    "date": 1798070400000,
-    "reason": "Ny produkt."
-  },
-  {
     "id": "3772635",
     "date": 1798156800000,
     "reason": "Ny produkt."
@@ -132,6 +97,11 @@
   {
     "id": "8825401",
     "date": 1798588800000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "8824135",
+    "date": 1798675200000,
     "reason": "Ny produkt."
   }
 ]
