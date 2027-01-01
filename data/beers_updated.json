@@ -1,80 +1,5 @@
 [
   {
-    "id": "3772635",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "8227835",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "8966535",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1322212",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1121412",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1347203",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1032732",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1343134",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1002134",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1001634",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1055234",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1095734",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1052634",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "1032434",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
-    "id": "9319234",
-    "date": 1798156800000,
-    "reason": "Ny produkt."
-  },
-  {
     "id": "3139334",
     "date": 1798243200000,
     "reason": "Ny produkt."
@@ -102,6 +27,71 @@
   {
     "id": "8824135",
     "date": 1798675200000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "3522435",
+    "date": 1798761600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "149403",
+    "date": 1798761600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1051403",
+    "date": 1798761600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1346801",
+    "date": 1798761600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1043403",
+    "date": 1798761600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "8924603",
+    "date": 1798761600000,
+    "reason": "Priset ändrades från 31.9 till 32.9 kr."
+  },
+  {
+    "id": "1052234",
+    "date": 1798761600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1049434",
+    "date": 1798761600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1060234",
+    "date": 1798761600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1096834",
+    "date": 1798761600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1349434",
+    "date": 1798761600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1344135",
+    "date": 1798761600000,
+    "reason": "Ny produkt."
+  },
+  {
+    "id": "1347335",
+    "date": 1798761600000,
     "reason": "Ny produkt."
   }
 ]

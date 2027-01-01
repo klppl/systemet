@@ -23482,5 +23482,78 @@
     "rating_count": 2093,
     "beer_slug": "great-notion-brewing-stone-to-the-bone",
     "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4476235_f8f98_sm.jpeg"
-  }
+  },
+  "9319234": {
+    "bid": 3759,
+    "beer_name": "Snake Dog IPA",
+    "brewery_name": "Flying Dog Brewery",
+    "rating_score": 3.59,
+    "rating_count": 205394,
+    "beer_slug": "flying-dog-brewery-snake-dog-ipa",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3759_9ffde_sm.jpeg"
+  },
+  "1343134": {
+    "bid": 2359933,
+    "beer_name": "Tahoe Haze",
+    "brewery_name": "Revision Brewing Company",
+    "rating_score": 4.01,
+    "rating_count": 10330,
+    "beer_slug": "revision-brewing-company-tahoe-haze",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-2359933_6c975_sm.jpeg"
+  },
+  "1052634": {
+    "bid": 4700906,
+    "beer_name": "Layers",
+    "brewery_name": "Polly's Brew Co.",
+    "rating_score": 3.96,
+    "rating_count": 1963,
+    "beer_slug": "polly-s-brew-co-layers",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4700906_323ee_sm.jpeg"
+  },
+  "1095734": {
+    "bid": 2200659,
+    "beer_name": "HOPSMACKER Double IPA",
+    "brewery_name": "Bach Brewing",
+    "rating_score": 4.02,
+    "rating_count": 433,
+    "beer_slug": "bach-brewing-hopsmacker-double-ipa",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-2200659_17c2f_sm.jpeg"
+  },
+  "1055234": {
+    "bid": 6780249,
+    "beer_name": "Year 2 - 999g/L: Apricot, Mango, Guava & Pineapple",
+    "brewery_name": "Vault City Brewing",
+    "rating_score": 4.29,
+    "rating_count": 3323,
+    "beer_slug": "vault-city-brewing-year-2-999g-l-apricot-mango-guava-and-pineapple",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6780249_2073b_sm.jpeg"
+  },
+  "1001634": {
+    "bid": 3395023,
+    "beer_name": "Neon Daimon",
+    "brewery_name": "Salama Brewing Company",
+    "rating_score": 3.84,
+    "rating_count": 3456,
+    "beer_slug": "salama-brewing-company-neon-daimon",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3395023_4db30_sm.jpeg"
+  },
+  "1002134": {
+    "bid": 6791147,
+    "beer_name": "Apple X Mango X Banana X Cinnamon Smoothie Sour Ale",
+    "brewery_name": "Ārpus Brewing Co.",
+    "rating_score": 4.24,
+    "rating_count": 1266,
+    "beer_slug": "arpus-brewing-co-apple-x-mango-x-banana-x-cinnamon-smoothie-sour-ale",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6791147_dad0c_sm.jpeg"
+  },
+  "1032732": {
+    "bid": 6845000,
+    "beer_name": "Royal Cookie: Monolith",
+    "brewery_name": "Funky Fluid",
+    "rating_score": 4.17,
+    "rating_count": 1047,
+    "beer_slug": "funky-fluid-royal-cookie-monolith",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6845000_9b0d8_sm.jpeg"
+  },
+  "1347203": null
 }
